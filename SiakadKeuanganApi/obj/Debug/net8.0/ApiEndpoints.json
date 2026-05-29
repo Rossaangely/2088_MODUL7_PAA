@@ -1,0 +1,127 @@
+[
+  {
+    "ContainingType": "SiakadKeuanganApi.Controllers.KeuanganController",
+    "Method": "GetAll",
+    "RelativePath": "api/Keuangan",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SiakadKeuanganApi.Controllers.KeuanganController",
+    "Method": "GetByMahasiswaId",
+    "RelativePath": "api/Keuangan/{mahasiswaId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mahasiswaId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SiakadKeuanganApi.Controllers.KeuanganController",
+    "Method": "Bayar",
+    "RelativePath": "api/Keuangan/bayar/{mahasiswaId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mahasiswaId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "SiakadKeuanganApi.DTOs.PembayaranDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SiakadKeuanganApi.Controllers.KeuanganController",
+    "Method": "GetRiwayat",
+    "RelativePath": "api/Keuangan/riwayat",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SiakadKeuanganApi.Controllers.KeuanganController",
+    "Method": "GetRiwayatById",
+    "RelativePath": "api/Keuangan/riwayat/{mahasiswaId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mahasiswaId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SiakadKeuanganApi.Controllers.KeuanganController",
+    "Method": "UpdateUKT",
+    "RelativePath": "api/Keuangan/ukt/{mahasiswaId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mahasiswaId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "SiakadKeuanganApi.DTOs.UpdateUKTDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SiakadKeuanganApi.Controllers.SyncController",
+    "Method": "SyncMahasiswa",
+    "RelativePath": "api/Sync/mahasiswa",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SiakadKeuanganApi.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[SiakadKeuanganApi.WeatherForecast, SiakadKeuanganApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]
